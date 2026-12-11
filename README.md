@@ -82,7 +82,7 @@ The saved pipeline includes preprocessing and the trained classifier. It expects
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/bhaktikandalkar668-cmyk
+git clone https://github.com/bhaktikandalkar668-cmyk/Titanic-survival-prediction-
 cd titanic-survival-prediction
 ```
 
